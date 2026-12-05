@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_bg
+drawable ic_launcher_foreground
+drawable ic_notif
+drawable widget_bg
+drawable widget_btn_a
+drawable widget_btn_p
+font poppins_bold
+font poppins_medium
+font poppins_regular
+font poppins_semibold
+id widget_btn_a
+id widget_btn_p
+id widget_root
+id widget_status
+id widget_sub
+id widget_title
+layout widget_class
+mipmap ic_launcher
+string app_name
+style Theme.CampusMate
+xml file_paths
+xml widget_info

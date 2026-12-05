@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.campusmate.app-debug-47:/font_poppins_medium.ttf.flat",
+        "source": "com.campusmate.app-main-49:/font/poppins_medium.ttf"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/layout_widget_class.xml.flat",
+        "source": "com.campusmate.app-main-49:/layout/widget_class.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/drawable_widget_btn_a.xml.flat",
+        "source": "com.campusmate.app-main-49:/drawable/widget_btn_a.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/drawable_ic_launcher_bg.xml.flat",
+        "source": "com.campusmate.app-main-49:/drawable/ic_launcher_bg.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/xml_widget_info.xml.flat",
+        "source": "com.campusmate.app-main-49:/xml/widget_info.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/font_poppins_semibold.ttf.flat",
+        "source": "com.campusmate.app-main-49:/font/poppins_semibold.ttf"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/drawable_widget_btn_p.xml.flat",
+        "source": "com.campusmate.app-main-49:/drawable/widget_btn_p.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/drawable_widget_bg.xml.flat",
+        "source": "com.campusmate.app-main-49:/drawable/widget_bg.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/drawable_ic_notif.xml.flat",
+        "source": "com.campusmate.app-main-49:/drawable/ic_notif.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/font_poppins_bold.ttf.flat",
+        "source": "com.campusmate.app-main-49:/font/poppins_bold.ttf"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/font_poppins_regular.ttf.flat",
+        "source": "com.campusmate.app-main-49:/font/poppins_regular.ttf"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.campusmate.app-main-49:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/xml_file_paths.xml.flat",
+        "source": "com.campusmate.app-main-49:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.campusmate.app-debug-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.campusmate.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
